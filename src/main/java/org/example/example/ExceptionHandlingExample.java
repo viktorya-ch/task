@@ -4,6 +4,7 @@ import org.example.exception.NegativeNumberException;
 import org.example.exception.TooLargeNumberException;
 
 public class ExceptionHandlingExample {
+
     public static int processPositiveNumber(int number, int maxValue)
             throws NegativeNumberException, TooLargeNumberException {
         if (number < 0) {
